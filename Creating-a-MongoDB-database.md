@@ -18,4 +18,4 @@ In the connection string as shown above, you need to replace `<password>` with t
 So it would finally look like this for me (with username: admin, password: pass, dbname: todo)
 `mongodb+srv://admin:pass@cluster0.bqss1.mongodb.net/todo?retryWrites=true&w=majority`
 
-Credit to: (singhayushh)[https://gist.github.com/singhayushh]
+Credit to: [singhayushh](https://gist.github.com/singhayushh)
